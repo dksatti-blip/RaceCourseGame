@@ -27,6 +27,10 @@ Playing on Windows Machines:
 * RaceCourse_Data(Folder)
 * UnityPlayer.dll
 
+This version shows status messages changes in scenarios like: Client joining after the game has started
 About the Game:
 One of you is the host of the game, and the other is a Client.
 The Letter W moves the car forward, S backwards, WA - Left wards, WD rightwards.
+
+Version 3.0:
+Version 3.0 contains changes or mobile devices. It has the old status messages changes and also the buttons LEFT,RIGHT,BRAKE and GO on the mobile devices need for playing. It also has an EXIT button for graceful exit which is very useful on mobile devices
