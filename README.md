@@ -33,4 +33,11 @@ One of you is the host of the game, and the other is a Client.
 The Letter W moves the car forward, S backwards, WA - Left wards, WD rightwards.
 
 Version 3.0:
-Version 3.0 contains changes or mobile devices. It has the old status messages changes and also the buttons LEFT,RIGHT,BRAKE and GO on the mobile devices need for playing. It also has an EXIT button for graceful exit which is very useful on mobile devices
+Version 3.0 contains changes for mobile devices. It has the old status messages changes and also the buttons LEFT,RIGHT,BRAKE and GO on the mobile devices needed for playing. It also has an EXIT button for graceful exit which is very useful on mobile devices.
+The android .apk can be downloaded on to your device and double clicked to create the RaceCourse app for android devices.
+The iOS .ipa is little complicated. You need to first download it onto your iOS device then do the following:
+Install Sideloadly or AltStore Classic.
+Connect their iPhone to their computer.
+Sign and install RaceCourse using your own Apple Account.
+Renew the application signing every seven days.
+
