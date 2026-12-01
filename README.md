@@ -27,6 +27,7 @@ Playing on Windows Machines:
 * RaceCourse_Data(Folder)
 * UnityPlayer.dll
 
+This version shows status messages changes in scenarios like: Client joining after the game has started
 About the Game:
 One of you is the host of the game, and the other is a Client.
 The Letter W moves the car forward, S backwards, WA - Left wards, WD rightwards.
